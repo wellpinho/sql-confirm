@@ -1,0 +1,31 @@
+{
+  "name": "sql-confirm",
+  "version": "1.0.0",
+  "description": "[![NPM Version](https://img.shields.io/npm/v/sql-confirm?color=blue)](https://www.npmjs.com/package/sql-confirm) [![License](https://img.shields.io/badge/license-MIT-green)](LICENSE) [![Build](https://img.shields.io/github/actions/workflow/status/YOUR_GITHUB/sql-confirm/ci.yml?branch=main)](https://github.com/YOUR_GITHUB/sql-confirm)",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "directories": {
+    "example": "examples"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "ts-node examples/demo.ts"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/wellpinho/sql-confirm.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/wellpinho/sql-confirm/issues"
+  },
+  "homepage": "https://github.com/wellpinho/sql-confirm#readme",
+  "devDependencies": {
+    "@types/node": "^24.3.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.2"
+  }
+}
